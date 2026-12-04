@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI + Finance YouTube Niche — Competitive Research (2026)</title>
+<meta name="description" content="Raw, source-cited research on the AI + Personal Finance YouTube niche: top creators, RPM/CPM, sponsorship rates, scripts, thumbnails, and production workflow." />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a0e1a;
+    --bg-2:#0f1424;
+    --card:#131a2e;
+    --card-2:#1a2240;
+    --line:rgba(255,255,255,.08);
+    --text:#e6ecf5;
+    --muted:#9aa6bd;
+    --gold:#f5c451;
+    --gold-2:#e0a82c;
+    --green:#3ddc97;
+    --red:#ff6b6b;
+    --blue:#5aa9ff;
+    --purple:#b388ff;
+    --grad: linear-gradient(135deg,#f5c451 0%,#e0a82c 50%,#b46b1f 100%);
+    --grad-2: linear-gradient(135deg,#5aa9ff 0%,#b388ff 100%);
+    --grad-3: linear-gradient(135deg,#3ddc97 0%,#5aa9ff 100%);
+    --shadow:0 20px 60px rgba(0,0,0,.45);
+    --r:16px;
+    --r-lg:22px;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* Animated background blobs */
+  body::before, body::after{
+    content:"";position:fixed;width:600px;height:600px;border-radius:50%;
+    filter:blur(120px);opacity:.18;z-index:-1;pointer-events:none;
+  }
+  body::before{background:#f5c451;top:-200px;left:-200px;animation:float 18s ease-in-out infinite}
+  body::after{background:#5aa9ff;bottom:-200px;right:-200px;animation:float 22s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(80px,60px)}}
+
+  a{color:var(--gold);text-decoration:none;border-bottom:1px dashed rgba(245,196,81,.4);transition:.2s}
+  a:hover{color:#fff;border-color:#fff}
+  h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* HERO */
+  .hero{
+    padding:90px 0 70px;
+    text-align:center;
+    position:relative;
+  }
+  .badge{
+    display:inline-block;padding:8px 18px;border-radius:50px;
+    background:rgba(245,196,81,.12);
+    color:var(--gold);
+    font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    border:1px solid rgba(245,196,81,.3);
+    margin-bottom:24px;
+  }
+  .hero h1{
+    font-size:clamp(36px,5.5vw,64px);
+    font-weight:900;
+    background:var(--grad);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:18px;
+  }
+  .hero p.lead{
+    color:var(--muted);
+    font-size:clamp(16px,1.5vw,19px);
+    max-width:780px;margin:0 auto 36px;
+  }
+  .meta{
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:center;
+    color:var(--muted);font-size:13px;
+  }
+  .meta span{display:inline-flex;align-items:center;gap:6px}
+  .dot{width:6px;height:6px;background:var(--gold);border-radius:50%;display:inline-block}
+
+  /* TOC */
+  .toc{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    padding:28px 32px;
+    margin:40px 0 60px;
+    box-shadow:var(--shadow);
+  }
+  .toc h3{font-size:14px;font-family:'Inter',sans-serif;font-weight:700;
+    text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:18px}
+  .toc ol{list-style:none;counter-reset:toc;display:grid;gap:10px;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .toc ol li{counter-increment:toc;padding-left:38px;position:relative}
+  .toc ol li::before{
+    content:counter(toc,decimal-leading-zero);
+    position:absolute;left:0;top:0;
+    width:28px;height:28px;border-radius:8px;
+    background:var(--grad);color:#0a0e1a;
+    font-weight:800;font-size:12px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .toc ol li a{border:none;color:var(--text);font-weight:500}
+  .toc ol li a:hover{color:var(--gold)}
+
+  /* Stat row */
+  .stats{
+    display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    margin:30px 0 60px;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--r);padding:24px;
+    position:relative;overflow:hidden;
+    transition:transform .3s ease, border-color .3s ease;
+  }
+  .stat:hover{transform:translateY(-4px);border-color:rgba(245,196,81,.4)}
+  .stat::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);
+  }
+  .stat .num{
+    font-family:'Playfair Display',serif;
+    font-size:36px;font-weight:900;
+    background:var(--grad);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:4px;line-height:1;
+  }
+  .stat .label{color:var(--muted);font-size:13px;font-weight:500}
+
+  /* SECTION */
+  section.box{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    padding:44px;
+    margin-bottom:36px;
+    box-shadow:var(--shadow);
+    position:relative;
+    transition:border-color .3s ease;
+  }
+  section.box:hover{border-color:rgba(245,196,81,.18)}
+  section.box .num-tag{
+    position:absolute;top:-14px;left:36px;
+    background:var(--grad);color:#0a0e1a;
+    font-weight:800;font-size:12px;letter-spacing:.1em;
+    padding:6px 14px;border-radius:50px;
+    text-transform:uppercase;
+  }
+  section.box h2{
+    font-size:clamp(24px,3vw,32px);
+    margin-bottom:8px;color:#fff;
+  }
+  section.box .sub{color:var(--muted);font-size:15px;margin-bottom:24px}
+  section.box h3{
+    font-size:19px;color:var(--gold);
+    margin:26px 0 12px;font-weight:700;
+    font-family:'Inter',sans-serif;letter-spacing:.01em;
+  }
+  section.box p{color:#cdd5e3;margin-bottom:14px}
+  section.box ul{padding-left:0;list-style:none}
+  section.box ul li{
+    padding:10px 0 10px 28px;position:relative;color:#cdd5e3;
+    border-bottom:1px solid rgba(255,255,255,.04);
+  }
+  section.box ul li:last-child{border-bottom:none}
+  section.box ul li::before{
+    content:"";position:absolute;left:6px;top:18px;
+    width:8px;height:8px;background:var(--grad);border-radius:50%;
+  }
+  strong{color:#fff;font-weight:700}
+  em{color:var(--gold);font-style:normal;font-weight:600}
+
+  /* Table */
+  .tbl-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--line);margin:18px 0}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+  thead th{
+    background:var(--card-2);color:var(--gold);
+    text-align:left;padding:14px 18px;font-weight:600;
+    font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
+    border-bottom:1px solid var(--line);
+  }
+  tbody td{padding:14px 18px;border-bottom:1px solid var(--line);color:#cdd5e3}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover td{background:rgba(255,255,255,.02)}
+  tbody td:first-child{color:#fff;font-weight:600}
+
+  /* Callouts */
+  .callout{
+    border-left:3px solid var(--gold);
+    background:linear-gradient(90deg,rgba(245,196,81,.08),transparent);
+    padding:18px 22px;border-radius:0 12px 12px 0;
+    margin:18px 0;color:#cdd5e3;
+  }
+  .callout.warn{
+    border-color:var(--red);
+    background:linear-gradient(90deg,rgba(255,107,107,.08),transparent);
+  }
+  .callout.win{
+    border-color:var(--green);
+    background:linear-gradient(90deg,rgba(61,220,151,.08),transparent);
+  }
+  .callout strong{display:block;margin-bottom:4px;color:#fff}
+
+  /* Pill list */
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .pill{
+    padding:6px 14px;border-radius:50px;
+    background:rgba(90,169,255,.1);color:var(--blue);
+    font-size:13px;font-weight:500;border:1px solid rgba(90,169,255,.25);
+  }
+
+  /* Tier cards */
+  .tier-grid{
+    display:grid;gap:18px;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    margin:18px 0;
+  }
+  .tier{
+    background:var(--card-2);border:1px solid var(--line);
+    border-radius:14px;padding:20px;
+    position:relative;
+  }
+  .tier .label{
+    font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);font-weight:700;margin-bottom:6px;
+  }
+  .tier .val{
+    font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:#fff;
+    margin-bottom:8px;line-height:1.15;
+  }
+  .tier .desc{font-size:13px;color:var(--muted)}
+
+  /* Footer */
+  footer{
+    text-align:center;padding:60px 24px 80px;color:var(--muted);font-size:14px;
+    border-top:1px solid var(--line);margin-top:60px;
+  }
+  footer .made{
+    font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+    background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:8px;
+  }
+
+  @media(max-width:640px){
+    section.box{padding:30px 22px}
+    section.box .num-tag{left:20px}
+    .toc{padding:22px}
+    .hero{padding:60px 0 40px}
+  }
+
+  /* Print */
+  @media print{
+    body{background:#fff;color:#000}
+    body::before,body::after{display:none}
+    section.box,.toc,.stat{box-shadow:none;border:1px solid #ddd;background:#fff;color:#000}
+    a{color:#000}
+    .hero h1,.stat .num,footer .made{-webkit-text-fill-color:#000;color:#000;background:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">Competitive Research · June 2026</span>
+    <h1>AI + Personal Finance<br/>YouTube Niche</h1>
+    <p class="lead">Raw, source-cited facts on top creators, ad revenue (RPM/CPM), brand-deal rates, scripting frameworks, thumbnail strategy, and the production workflow that's actually winning in 2026.</p>
+    <div class="meta">
+      <span><span class="dot"></span> 25+ verified sources</span>
+      <span><span class="dot"></span> Updated June 2026</span>
+      <span><span class="dot"></span> 7 sections</span>
+    </div>
+  </header>
+
+  <!-- Top stats -->
+  <div class="stats">
+    <div class="stat"><div class="num">$15-22</div><div class="label">Personal Finance CPM (highest niche on YouTube)</div></div>
+    <div class="stat"><div class="num">$50-200</div><div class="label">Sponsor CPM for finance creators</div></div>
+    <div class="stat"><div class="num">+340%</div><div class="label">Growth in AI Tools niche (2026)</div></div>
+    <div class="stat"><div class="num">40K</div><div class="label">Views to earn $1,000 at $25 RPM</div></div>
+  </div>
+
+  <!-- TOC -->
+  <nav class="toc">
+    <h3>What's inside</h3>
+    <ol>
+      <li><a href="#s1">The niche reality</a></li>
+      <li><a href="#s2">Top competitors &amp; subscriber data</a></li>
+      <li><a href="#s3">Ad revenue: RPM &amp; CPM</a></li>
+      <li><a href="#s4">Brand deals &amp; sponsorships</a></li>
+      <li><a href="#s5">How creators make their videos</a></li>
+      <li><a href="#s6">The AI angle &amp; current news</a></li>
+      <li><a href="#s7">Raw takeaways for your channel</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section class="box" id="s1">
+    <span class="num-tag">Section 01</span>
+    <h2>The Niche Reality</h2>
+    <p class="sub">Why AI + Personal Finance is the best-paid combination on YouTube right now.</p>
+
+    <ul>
+      <li><strong>Personal finance is the highest-CPM niche on YouTube.</strong> Multiple 2026 analyses put it at <em>$15&ndash;22 CPM</em>, ahead of "make money online", real estate, and digital marketing. <a href="https://outlierkit.com/blog/most-profitable-youtube-niches" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>AI Tools &amp; Tutorials is the fastest-growing niche</strong> at roughly +340%, while <em>Personal Finance for Gen Z</em> grew ~+180%. <a href="https://outlierkit.com/resources/articles/top-10-most-profitable-youtube-niches-in-2026/" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>"AI finance tools" is explicitly named among the most profitable AI sub-niches</strong> for 2026. <a href="https://vidiq.com/blog/post/profitable-ai-niches-youtube/" target="_blank" rel="noopener">Source</a></li>
+    </ul>
+
+    <div class="callout warn">
+      <strong>Important warning</strong>
+      YouTube began <em>demonetizing low-effort, mass-produced template / faceless videos in late 2025</em>. AI-assisted content is fine; AI-generated spam is not. <a href="https://popularaitools.ai/blog/ai-faceless-youtube-channels-2026-guide" target="_blank" rel="noopener">Source</a>
+    </div>
+
+    <div class="callout win">
+      <strong>Your edge</strong>
+      You're stacking the highest-paying niche (finance) on top of the fastest-growing niche (AI), and your "with AI / without AI" framing protects you from the spam-filter crackdown.
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="box" id="s2">
+    <span class="num-tag">Section 02</span>
+    <h2>Top Competitors</h2>
+    <p class="sub">Approximate subscriber counts and positioning, 2026.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Creator</th><th>Subscribers</th><th>Style / Positioning</th></tr></thead>
+        <tbody>
+          <tr><td>Graham Stephan</td><td>~5.17M</td><td>Real estate + personal finance, frugality angle, very high output</td></tr>
+          <tr><td>Minority Mindset (Jaspreet Singh)</td><td>~2.47M</td><td>Aggressive "rethink money", investing education</td></tr>
+          <tr><td>Humphrey Yang</td><td>~2.03M</td><td>Simple explainers, started on TikTok, very clean visuals</td></tr>
+          <tr><td>Andrei Jikh</td><td>~2M+</td><td>Investing/dividends, ex-magician, cinematic production</td></tr>
+          <tr><td>Nate O'Brien</td><td>~1.3M</td><td>Minimalist, calm personal finance + productivity</td></tr>
+          <tr><td>Ben Felix</td><td>~400K+</td><td>Evidence-based investing, cites academic research papers</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="font-size:13px;color:var(--muted);margin-top:8px">Sources: <a href="https://socialblade.com/youtube/channel/UCV6KDgJskWaEckne5aPA0aQ" target="_blank" rel="noopener">Social Blade &mdash; Graham Stephan</a>, <a href="https://socialblade.com/youtube/channel/UCT3EznhW_CNFcfOlyDNTLLw" target="_blank" rel="noopener">Social Blade &mdash; Minority Mindset</a>, <a href="https://socialblade.com/youtube/handle/humphrey" target="_blank" rel="noopener">Social Blade &mdash; Humphrey Yang</a>, <a href="https://www.peopleandmedia.com/nate-obrien-net-worth/" target="_blank" rel="noopener">Nate O'Brien profile</a>, <a href="https://vidiq.com/youtube-stats/channel/UCGy7SkBjcIAgTiwkXEtPnYg/" target="_blank" rel="noopener">vidIQ &mdash; Andrei Jikh</a>.</p>
+
+    <h3>Two role models for YOUR specific niche</h3>
+    <ul>
+      <li><strong>Ben Felix</strong> &mdash; the gold standard for credibility. Reads actual research papers, cites sources, sells nothing. <em>This is the model for your "facts, not hype" content.</em> <a href="https://glenbradford.com/best-financial-youtube-channels" target="_blank" rel="noopener">Ranking source</a></li>
+      <li><strong>Humphrey Yang</strong> &mdash; the gold standard for <em>simplifying</em> finance for a broad audience. Named among the 5 creators others will copy in 2026. <a href="https://outlierkit.com/resources/youtube-finance-niche-creators/" target="_blank" rel="noopener">Teardown source</a></li>
+    </ul>
+
+    <h3>Other names worth studying</h3>
+    <div class="pills">
+      <span class="pill">WhiteBoard Finance</span>
+      <span class="pill">The Financial Diet</span>
+      <span class="pill">Ryan Scribner</span>
+      <span class="pill">Rachel Cruze</span>
+      <span class="pill">Joseph Carlson</span>
+      <span class="pill">Bald Guy Money</span>
+      <span class="pill">Quiet Quest</span>
+      <span class="pill">Think Media</span>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="box" id="s3">
+    <span class="num-tag">Section 03</span>
+    <h2>The Money &mdash; Ad Revenue</h2>
+    <p class="sub">CPM is what advertisers pay per 1,000 impressions. RPM is what <em>you</em> keep after YouTube's 45% cut. RPM is the number that matters.</p>
+
+    <div class="tier-grid">
+      <div class="tier">
+        <div class="label">Finance RPM range</div>
+        <div class="val">$8 &ndash; $30</div>
+        <div class="desc">Before country/format adjustments. Realistic blended: $15&ndash;$25.</div>
+      </div>
+      <div class="tier">
+        <div class="label">$1,000 in finance</div>
+        <div class="val">~40,000 views</div>
+        <div class="desc">At $25 RPM. Gaming needs ~333,000 views &mdash; an 8&times; difference.</div>
+      </div>
+      <div class="tier">
+        <div class="label">100K monthly views</div>
+        <div class="val">$3K &ndash; $10K</div>
+        <div class="desc">Same volume in entertainment yields only $200&ndash;$500.</div>
+      </div>
+      <div class="tier">
+        <div class="label">Tier-1 vs Tier-3</div>
+        <div class="val">5 &ndash; 8&times;</div>
+        <div class="desc">US/UK/CA/AU audiences pay 5&ndash;8&times; more RPM than Tier-3 markets.</div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <strong>Q4 spike</strong>
+      A US-focused finance channel can clear <em>$0.05+ per view in Q4 (Oct&ndash;Dec)</em> because of seasonal ad-budget surges.
+    </div>
+
+    <p style="font-size:13px;color:var(--muted)">Sources: <a href="https://rpmmeter.com/" target="_blank" rel="noopener">RPM Meter</a>, <a href="http://marksinsights.com/how-many-views-to-make-1000-on-youtube/" target="_blank" rel="noopener">Mark's Insights</a>, <a href="https://vexub.com/blog/top-10-highest-rpm-youtube-niches" target="_blank" rel="noopener">Vexub</a>, <a href="https://www.selfemployed.com/youtube-monetization-understanding-view-payments/" target="_blank" rel="noopener">SelfEmployed</a>.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="box" id="s4">
+    <span class="num-tag">Section 04</span>
+    <h2>The Bigger Money &mdash; Brand Deals</h2>
+    <p class="sub">This is where finance creators massively out-earn other niches. Ad revenue is often the <em>smaller</em> slice.</p>
+
+    <ul>
+      <li><strong>Sponsor CPM: $50&ndash;$200</strong> &mdash; the highest of any vertical on YouTube. <a href="https://creatorsagency.co/blog/youtube-sponsorship-rate-card-2026" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>50K views per video &rarr; $2,500&ndash;$10,000 per integration.</strong> <a href="https://creatorsagency.co/blog/youtube-sponsorship-rates-for-finance-creators-2026" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>Even tiny channels cash in:</strong> finance creators with ~5,000 subscribers reportedly earn ~$2,500 per sponsored video, vs lifestyle creators with 50K subs at ~$800. <a href="https://creatorsagency.co/blog/youtube-sponsorship-rates-micro-influencers-finance" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>Within finance, rates vary:</strong> a budgeting channel at 50K views &asymp; $3,500/deal; a crypto/trading channel with identical views &asymp; $8,000. Reason: finance audiences convert at <em>3&ndash;5&times;</em> the rate of entertainment audiences. <a href="https://creatorsagency.co/blog/youtube-brand-deal-rates-finance-niche-breakdown" target="_blank" rel="noopener">Source</a></li>
+    </ul>
+
+    <h3>Typical sponsors in this niche</h3>
+    <div class="pills">
+      <span class="pill">Brokerages</span>
+      <span class="pill">Budgeting apps</span>
+      <span class="pill">Banking apps</span>
+      <span class="pill">Credit tools</span>
+      <span class="pill">Tax software</span>
+      <span class="pill">AI finance tools (growing fast)</span>
+    </div>
+    <p style="margin-top:14px">AI finance tools are an active and growing sponsor category &mdash; and that is directly your lane.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="box" id="s5">
+    <span class="num-tag">Section 05</span>
+    <h2>How Creators Actually Make Their Videos</h2>
+    <p class="sub">Research workflow, scripting frameworks, and thumbnail strategy.</p>
+
+    <h3>1. Research / idea selection</h3>
+    <ul>
+      <li>The 2026 shift: winners <strong>pick better topics validated against outlier data <em>before</em> filming</strong>, not just better titles. <a href="https://outlierkit.com/resources/youtube-music-promotion/" target="_blank" rel="noopener">Source</a></li>
+      <li>Standard tool stack: <strong>vidIQ Outliers</strong> (finds videos overperforming for channels <em>your size</em>), <strong>TubeBuddy</strong>, <strong>Social Blade</strong>, <strong>OutlierKit</strong>. <a href="https://vidiq.com/blog/post/vidiq-outliers-tool/" target="_blank" rel="noopener">vidIQ source</a></li>
+      <li>8-dimension competitor analysis framework: niche mapping &middot; competitor discovery &middot; performance benchmarking &middot; audience psychographics &middot; outliers &middot; sponsor intelligence &middot; monetization funnels &middot; comment intelligence. <a href="https://outlierkit.com/resources/youtube-competitor-analysis-guide/" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>Comment mining is gold</strong> &mdash; your audience tells you the next video idea.</li>
+    </ul>
+
+    <h3>2. Script structure (consistent across nearly every source)</h3>
+    <p>The proven structure is <strong>Hook &rarr; Value loops &rarr; CTA</strong>:</p>
+    <ul>
+      <li><strong>Pattern-interrupt hook in the first ~30 seconds</strong> is the single most important part. <a href="https://outlierkit.com/resources/youtube-script-writing/" target="_blank" rel="noopener">Source</a></li>
+      <li><strong>Retention is created by unresolved tension</strong> &mdash; open a loop, close it, open the next. <a href="https://outlierkit.com/resources/youtube-scriptwriting-methods-compared/" target="_blank" rel="noopener">Source</a></li>
+      <li>Aim for <em>~70&ndash;85% retention at the 5-second mark</em>; hooks fail on <strong>pacing</strong>, not content. <a href="https://narrationbox.com/blog/hook-pacing-templates-for-youtube" target="_blank" rel="noopener">Source</a></li>
+      <li>Sales-friendly variation (good for sponsored segments): <strong>Hook &rarr; Credibility &rarr; Demonstration &rarr; Value-added Close.</strong> <a href="https://www.socialmediaexaminer.com/youtube-scripting-strategies-that-sell-a-proven-model-for-success/" target="_blank" rel="noopener">Source</a></li>
+      <li>For finance specifically: <strong>storytelling makes dry information memorable</strong> &mdash; wrap concepts in a person/scenario, add a retention spike (surprise, question, tone shift) every few minutes. <a href="https://flarecut.com/blog/script-writing-faceless-videos/" target="_blank" rel="noopener">Source</a></li>
+    </ul>
+
+    <h3>3. Thumbnails (the click decision)</h3>
+    <ul>
+      <li><strong>Good CTR is 5&ndash;7%; average is 3&ndash;4%.</strong> <a href="https://www.vidiq.com/blog/post/youtube-custom-thumbnails-ctr/" target="_blank" rel="noopener">vidIQ source</a></li>
+      <li>Formula: <em>1280x720, high-contrast colors, one clear idea, minimal bold text (&lt;12 chars), readable on mobile.</em></li>
+      <li><strong>Expressive human faces lift CTR ~20&ndash;50%.</strong> <a href="https://awisee.com/blog/youtube-thumbnail-best-practices/" target="_blank" rel="noopener">Source 1</a> &middot; <a href="https://ventress.app/optimizing-youtube-thumbnails/" target="_blank" rel="noopener">Source 2</a></li>
+      <li>This is why Graham/Humphrey put their reacting face + one big number on thumbnails.</li>
+    </ul>
+
+    <div class="callout warn">
+      <strong>Strong implication</strong>
+      Don't go fully faceless if you can avoid it. Your face on thumbnails directly increases clicks and protects you from YouTube's anti-spam crackdown.
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="box" id="s6">
+    <span class="num-tag">Section 06</span>
+    <h2>The AI Angle &mdash; What's Current</h2>
+    <p class="sub">Timely content angles you should build around immediately.</p>
+
+    <ul>
+      <li><strong>OpenAI launched a "personal finance experience" in ChatGPT on May 15, 2026</strong> (Pro subscribers, US-only at launch). It connects bank accounts, cards, and brokerages via <em>Plaid (12,000+ institutions)</em>, with a spending dashboard powered by GPT-5.5. <a href="https://openai.com/index/personal-finance-chatgpt/" target="_blank" rel="noopener">OpenAI announcement</a> &middot; <a href="https://felloai.com/chatgpt-personal-finance-review/" target="_blank" rel="noopener">Review</a></li>
+      <li>It can flag forgotten subscriptions, project a path to homeownership, and answer "Am I spending more on dining this year?" with real data. <a href="https://www.forbes.com/sites/gabrielalinzainescu/2026/05/18/chatgpt-now-knows-your-bank-balance-should-you-be-worried/" target="_blank" rel="noopener">Forbes</a></li>
+    </ul>
+
+    <h3>The "without-AI / facts" counterweight you mentioned</h3>
+    <ul>
+      <li>Studies show <strong>AI answers personal-finance questions wrong ~35% of the time</strong>. <a href="https://ca.finance.yahoo.com/news/millions-trust-retirement-tool-wrong-103000229.html" target="_blank" rel="noopener">Yahoo Finance</a></li>
+      <li>Experts are urging caution about handing financial data to AI. <a href="https://www.forbes.com/sites/alejandrarojas/2026/06/08/can-ai-help-you-take-control-of-your-money-experts-urge-caution/" target="_blank" rel="noopener">Forbes</a></li>
+    </ul>
+
+    <div class="callout win">
+      <strong>This is your differentiator</strong>
+      The privacy + accuracy debate around AI in personal finance is your differentiator. You can run "AI says X, here's what's actually true" videos that build the Ben-Felix-style trust on top of the AI hype wave.
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="box" id="s7">
+    <span class="num-tag">Section 07</span>
+    <h2>Raw Takeaways for Your Channel</h2>
+    <p class="sub">The seven things that matter most.</p>
+
+    <ul>
+      <li><strong>The combo is legit.</strong> Highest-CPM niche &times; fastest-growing niche. Few creators sit precisely at AI &times; personal-finance with a "facts, not hype" framing &mdash; that's your gap.</li>
+      <li><strong>Money math:</strong> at finance RPM (~$15&ndash;25), <em>40K views &asymp; $1,000 ad revenue</em>, and sponsorships can pay <em>$2,500&ndash;$10,000 per integration</em> even at modest view counts.</li>
+      <li><strong>Sponsorships will likely be your biggest revenue lever</strong> &mdash; and AI-finance-tool companies are actively buying these slots.</li>
+      <li><strong>Audience geography decides your RPM.</strong> Lean US/UK/Canada-facing topics for the high end; otherwise expect lower RPM but easier reach.</li>
+      <li><strong>Don't go faceless / AI-mass-produced.</strong> YouTube demonetizes that now, and faces lift CTR. Use AI as a <em>tool</em> (research, scripting, thumbnails), not the whole product.</li>
+      <li><strong>Steal the structure, not the content:</strong> 30-second pattern-interrupt hook &rarr; open/close curiosity loops &rarr; 1 idea per thumbnail with a face + big number.</li>
+      <li><strong>Your unfair advantage:</strong> the AI-accuracy/privacy controversy. Honest "where AI gets finance wrong" videos will out-trust the hype channels.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>Caveat to keep in mind</strong>
+      All subscriber/earnings figures here are third-party <em>estimates</em>, and the RPM/sponsorship ranges are niche averages. Your real numbers will depend heavily on your audience's country and your sponsor negotiations.
+    </div>
+  </section>
+
+  <footer>
+    <div class="made">AI &times; Personal Finance &mdash; Niche Research</div>
+    <div>Compiled June 14, 2026 &middot; All numbers are sourced; subscriber counts and earnings are third-party estimates and may move.</div>
+  </footer>
+
+</div>
+
+</body>
+</html>
